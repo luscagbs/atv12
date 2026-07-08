@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>{{ produto.nome }}</h1>
+
+<h2 style="color:green;">
+    R$ {{ produto.preco }}
+</h2>
+
+<hr>
+
+<p>
+
+<strong>Categoria:</strong>
+
+{{ produto.categoria }}
+
+</p>
+
+<p>
+
+{{ produto.descricao }}
+
+</p>
+
+<br>
+
+<a href="{% url 'lista_produtos' %}">
+
+← Voltar para Produtos
+
+</a>
+
+{% endblock %}

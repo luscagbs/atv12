@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>{{ servico.nome_servico }}</h1>
+
+<hr>
+
+<p>
+
+<strong>Responsável:</strong>
+
+{{ servico.responsavel }}
+
+</p>
+
+<p>
+
+<strong>Tempo Estimado:</strong>
+
+{{ servico.tempo_estimado }}
+
+</p>
+
+<p>
+
+<strong>Pré-requisitos</strong>
+
+</p>
+
+<p>
+
+{{ servico.requisitos }}
+
+</p>
+
+<br>
+
+<a href="{% url 'lista_servicos' %}">
+← Voltar para Serviços
+</a>
+
+{% endblock %}

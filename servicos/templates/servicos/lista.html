@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Portfólio de Serviços</h2>
+
+<table>
+
+    <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Nome do Serviço</th>
+            <th>Profissional Responsável</th>
+            <th>Tempo Estimado</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+    {% for servico in servicos %}
+
+        <tr>
+
+            <td>
+
+                <a href="{% url 'detalhe_servico' servico.id %}">
+                    {{ servico.id }}
+                </a>
+
+            </td>
+
+            <td>{{ servico.nome_servico }}</td>
+
+            <td>{{ servico.responsavel }}</td>
+
+            <td>{{ servico.tempo_estimado }}</td>
+
+        </tr>
+
+    {% endfor %}
+
+    </tbody>
+
+</table>
+
+<br>
+
+<a href="{% url 'home' %}">
+← Voltar para Home
+</a>
+
+{% endblock %}
